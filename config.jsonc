@@ -1,0 +1,36 @@
+{
+  "margin-top":10,
+  "margin-bottom":0,
+  "layer":"bottom",
+  "position":"top",
+  "height":40,
+  "width":1900,
+  "modules-right":["custom/memory","backlight","wireplumber","network"],
+  "modules-left":["clock"],
+  "clock":{
+    "interval":1,
+    "format":"[ \uf017  {:%a  %h/%d  %H:%M <span size=\"xx-small\">%S</span>} ]",
+  },
+  "network":{
+    "format-wifi":"[ {icon} ]",
+    "format-icons": ["󰤯 ", "󰤟 ", "󰤢 ", "󰤥 ", "󰤨 "],
+    "format-ethernet": "󰀂",
+    "format-alt": "󱛇",
+    "format-disconnected": "󰖪",
+    "tooltip-format-wifi": "{icon} {essid}\n⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}",
+    "tooltip-format-ethernet": "󰀂  {ifname}\n⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}",
+    "tooltip-format-disconnected": "Disconnected",
+    "on-click": "nm-connection-editor",
+    "interval": 10,
+    "nospacing": 1
+  },
+  "wireplumber":{
+    "format":"[ {icon} {volume}% ]",
+    "format-icons":["\uf026 ","\uf027 ","\uf028 "],
+  },
+  "custom/memory":{
+    "interval":5,
+    "format":"[ \uefc5  {}% ]",
+    "exec":"/home/oeshennix/.config/waybar/scripts/memory"
+  }
+}
