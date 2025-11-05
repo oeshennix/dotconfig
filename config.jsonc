@@ -30,7 +30,7 @@
   },
   "custom/memory":{
     "interval":5,
-    "format":"[ \uefc5  {}% ]",
+    "format":"[ RAM {}% ]",
     "exec":"/home/oeshennix/.config/waybar/scripts/memory"
   }
 }
